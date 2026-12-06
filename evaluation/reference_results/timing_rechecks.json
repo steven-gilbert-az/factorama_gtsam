@@ -1,0 +1,1100 @@
+{
+  "linear_10_fixed": {
+    "classic": {
+      "default_1": {
+        "median_solve_ms": 0.037688,
+        "median_total_ms": 0.051109,
+        "iterations": [
+          1
+        ],
+        "final_error": 10.607029996209924
+      },
+      "default_2": {
+        "median_solve_ms": 0.03849,
+        "median_total_ms": 0.05508299999999999,
+        "iterations": [
+          1
+        ],
+        "final_error": 10.607029996209924
+      },
+      "default_3": {
+        "median_solve_ms": 0.029536,
+        "median_total_ms": 0.039898,
+        "iterations": [
+          1
+        ],
+        "final_error": 10.607029996209924
+      }
+    },
+    "full": {
+      "default_1": {
+        "median_solve_ms": 0.55682,
+        "median_total_ms": 0.563977,
+        "iterations": [
+          1
+        ],
+        "final_error": 10.607029996209922
+      },
+      "default_2": {
+        "median_solve_ms": 0.697022,
+        "median_total_ms": 0.7060390000000001,
+        "iterations": [
+          1
+        ],
+        "final_error": 10.607029996209922
+      },
+      "default_3": {
+        "median_solve_ms": 0.384144,
+        "median_total_ms": 0.395188,
+        "iterations": [
+          1
+        ],
+        "final_error": 10.607029996209922
+      },
+      "single_thread": {
+        "median_solve_ms": 0.123229,
+        "median_total_ms": 0.126392,
+        "iterations": [
+          1
+        ],
+        "final_error": 10.607029996209922
+      }
+    },
+    "minimal": {
+      "default_1": {
+        "median_solve_ms": 0.124194,
+        "median_total_ms": 0.128434,
+        "iterations": [
+          1
+        ],
+        "final_error": 10.607029996209922
+      },
+      "default_2": {
+        "median_solve_ms": 0.129723,
+        "median_total_ms": 0.13373200000000002,
+        "iterations": [
+          1
+        ],
+        "final_error": 10.607029996209922
+      },
+      "default_3": {
+        "median_solve_ms": 0.102901,
+        "median_total_ms": 0.105717,
+        "iterations": [
+          1
+        ],
+        "final_error": 10.607029996209922
+      }
+    },
+    "native": {
+      "default_1": {
+        "median_solve_ms": 0.559261,
+        "median_total_ms": 0.570279,
+        "iterations": [
+          1
+        ],
+        "final_error": 10.607029996209922
+      },
+      "default_2": {
+        "median_solve_ms": 0.510056,
+        "median_total_ms": 0.522613,
+        "iterations": [
+          1
+        ],
+        "final_error": 10.607029996209922
+      },
+      "default_3": {
+        "median_solve_ms": 0.546843,
+        "median_total_ms": 0.5681769999999999,
+        "iterations": [
+          1
+        ],
+        "final_error": 10.607029996209922
+      },
+      "single_thread": {
+        "median_solve_ms": 0.064236,
+        "median_total_ms": 0.067578,
+        "iterations": [
+          1
+        ],
+        "final_error": 10.607029996209922
+      }
+    }
+  },
+  "linear_100_fixed": {
+    "classic": {
+      "default_1": {
+        "median_solve_ms": 0.497215,
+        "median_total_ms": 0.686601,
+        "iterations": [
+          1
+        ],
+        "final_error": 171.11625723291277
+      },
+      "default_2": {
+        "median_solve_ms": 0.386327,
+        "median_total_ms": 0.518378,
+        "iterations": [
+          1
+        ],
+        "final_error": 171.11625723291277
+      },
+      "default_3": {
+        "median_solve_ms": 0.303997,
+        "median_total_ms": 0.428956,
+        "iterations": [
+          1
+        ],
+        "final_error": 171.11625723291277
+      }
+    },
+    "full": {
+      "default_1": {
+        "median_solve_ms": 2.063368,
+        "median_total_ms": 2.2009980000000002,
+        "iterations": [
+          1
+        ],
+        "final_error": 171.11625723291272
+      },
+      "default_2": {
+        "median_solve_ms": 1.944107,
+        "median_total_ms": 2.062134,
+        "iterations": [
+          1
+        ],
+        "final_error": 171.11625723291272
+      },
+      "default_3": {
+        "median_solve_ms": 2.141195,
+        "median_total_ms": 2.2527410000000003,
+        "iterations": [
+          1
+        ],
+        "final_error": 171.11625723291272
+      },
+      "single_thread": {
+        "median_solve_ms": 1.031631,
+        "median_total_ms": 1.099484,
+        "iterations": [
+          1
+        ],
+        "final_error": 171.11625723291272
+      }
+    },
+    "minimal": {
+      "default_1": {
+        "median_solve_ms": 0.887565,
+        "median_total_ms": 0.9680150000000001,
+        "iterations": [
+          1
+        ],
+        "final_error": 171.11625723291272
+      },
+      "default_2": {
+        "median_solve_ms": 0.989629,
+        "median_total_ms": 1.0803340000000001,
+        "iterations": [
+          1
+        ],
+        "final_error": 171.11625723291272
+      },
+      "default_3": {
+        "median_solve_ms": 0.858615,
+        "median_total_ms": 0.932845,
+        "iterations": [
+          1
+        ],
+        "final_error": 171.11625723291272
+      }
+    },
+    "native": {
+      "default_1": {
+        "median_solve_ms": 1.849122,
+        "median_total_ms": 1.964931,
+        "iterations": [
+          1
+        ],
+        "final_error": 171.1162572329127
+      },
+      "default_2": {
+        "median_solve_ms": 1.62321,
+        "median_total_ms": 1.718183,
+        "iterations": [
+          1
+        ],
+        "final_error": 171.1162572329127
+      },
+      "default_3": {
+        "median_solve_ms": 1.772566,
+        "median_total_ms": 1.9036849999999998,
+        "iterations": [
+          1
+        ],
+        "final_error": 171.1162572329127
+      },
+      "single_thread": {
+        "median_solve_ms": 0.858046,
+        "median_total_ms": 0.895413,
+        "iterations": [
+          1
+        ],
+        "final_error": 171.1162572329127
+      }
+    }
+  },
+  "linear_1000_fixed": {
+    "classic": {
+      "default_1": {
+        "median_solve_ms": 15.499969,
+        "median_total_ms": 16.429241,
+        "iterations": [
+          1
+        ],
+        "final_error": 1560.291719420764
+      },
+      "default_2": {
+        "median_solve_ms": 12.759608,
+        "median_total_ms": 13.658751,
+        "iterations": [
+          1
+        ],
+        "final_error": 1560.291719420764
+      },
+      "default_3": {
+        "median_solve_ms": 13.966683,
+        "median_total_ms": 14.840328,
+        "iterations": [
+          1
+        ],
+        "final_error": 1560.291719420764
+      }
+    },
+    "full": {
+      "default_1": {
+        "median_solve_ms": 19.876864,
+        "median_total_ms": 20.30859,
+        "iterations": [
+          1
+        ],
+        "final_error": 1560.2917194207635
+      },
+      "default_2": {
+        "median_solve_ms": 17.739778,
+        "median_total_ms": 18.090472000000002,
+        "iterations": [
+          1
+        ],
+        "final_error": 1560.291719420764
+      },
+      "default_3": {
+        "median_solve_ms": 18.137093,
+        "median_total_ms": 18.610773000000002,
+        "iterations": [
+          1
+        ],
+        "final_error": 1560.2917194207635
+      },
+      "single_thread": {
+        "median_solve_ms": 19.472208,
+        "median_total_ms": 19.697573,
+        "iterations": [
+          1
+        ],
+        "final_error": 1560.2917194207635
+      }
+    },
+    "minimal": {
+      "default_1": {
+        "median_solve_ms": 17.290438,
+        "median_total_ms": 17.463143000000002,
+        "iterations": [
+          1
+        ],
+        "final_error": 1560.291719420764
+      },
+      "default_2": {
+        "median_solve_ms": 20.356629,
+        "median_total_ms": 20.586103,
+        "iterations": [
+          1
+        ],
+        "final_error": 1560.291719420764
+      },
+      "default_3": {
+        "median_solve_ms": 15.102899,
+        "median_total_ms": 15.277602,
+        "iterations": [
+          1
+        ],
+        "final_error": 1560.291719420764
+      }
+    },
+    "native": {
+      "default_1": {
+        "median_solve_ms": 16.603277,
+        "median_total_ms": 17.363932,
+        "iterations": [
+          1
+        ],
+        "final_error": 1560.2917194207666
+      },
+      "default_2": {
+        "median_solve_ms": 16.808739,
+        "median_total_ms": 17.652836999999998,
+        "iterations": [
+          1
+        ],
+        "final_error": 1560.2917194207662
+      },
+      "default_3": {
+        "median_solve_ms": 15.309364,
+        "median_total_ms": 15.883105,
+        "iterations": [
+          1
+        ],
+        "final_error": 1560.2917194207666
+      },
+      "single_thread": {
+        "median_solve_ms": 17.154814,
+        "median_total_ms": 17.659654999999997,
+        "iterations": [
+          1
+        ],
+        "final_error": 1560.2917194207666
+      }
+    }
+  },
+  "slam_small_fixed": {
+    "classic": {
+      "default_1": {
+        "median_solve_ms": 4.406163,
+        "median_total_ms": 4.483714,
+        "iterations": [
+          10
+        ],
+        "final_error": 41.265183067199644
+      },
+      "default_2": {
+        "median_solve_ms": 3.194192,
+        "median_total_ms": 3.2431680000000003,
+        "iterations": [
+          10
+        ],
+        "final_error": 41.265183067199644
+      },
+      "default_3": {
+        "median_solve_ms": 3.421999,
+        "median_total_ms": 3.481532,
+        "iterations": [
+          10
+        ],
+        "final_error": 41.265183067199644
+      }
+    },
+    "full": {
+      "default_1": {
+        "median_solve_ms": 16.369955,
+        "median_total_ms": 16.458946,
+        "iterations": [
+          6
+        ],
+        "final_error": 41.265183067199644
+      },
+      "default_2": {
+        "median_solve_ms": 14.693583,
+        "median_total_ms": 14.779371000000001,
+        "iterations": [
+          6
+        ],
+        "final_error": 41.265183067199644
+      },
+      "default_3": {
+        "median_solve_ms": 14.986914,
+        "median_total_ms": 15.024717,
+        "iterations": [
+          6
+        ],
+        "final_error": 41.265183067199644
+      },
+      "single_thread": {
+        "median_solve_ms": 5.820252,
+        "median_total_ms": 5.852183,
+        "iterations": [
+          6
+        ],
+        "final_error": 41.265183067199644
+      }
+    },
+    "minimal": {
+      "default_1": {
+        "median_solve_ms": 6.916179,
+        "median_total_ms": 6.959083,
+        "iterations": [
+          6
+        ],
+        "final_error": 41.265183067199644
+      },
+      "default_2": {
+        "median_solve_ms": 7.436126,
+        "median_total_ms": 7.47701,
+        "iterations": [
+          6
+        ],
+        "final_error": 41.265183067199644
+      },
+      "default_3": {
+        "median_solve_ms": 5.619648,
+        "median_total_ms": 5.652817,
+        "iterations": [
+          6
+        ],
+        "final_error": 41.265183067199644
+      }
+    },
+    "native": {
+      "default_1": {
+        "median_solve_ms": 6.937308,
+        "median_total_ms": 6.9657,
+        "iterations": [
+          5
+        ],
+        "final_error": 60.62357044037831
+      },
+      "default_2": {
+        "median_solve_ms": 6.92655,
+        "median_total_ms": 6.972455,
+        "iterations": [
+          5
+        ],
+        "final_error": 60.62357044037831
+      },
+      "default_3": {
+        "median_solve_ms": 7.82983,
+        "median_total_ms": 7.877225,
+        "iterations": [
+          5
+        ],
+        "final_error": 60.62357044037831
+      },
+      "single_thread": {
+        "median_solve_ms": 3.161171,
+        "median_total_ms": 3.178892,
+        "iterations": [
+          5
+        ],
+        "final_error": 60.62357044037831
+      }
+    }
+  },
+  "slam_small_converged": {
+    "classic": {
+      "default_1": {
+        "median_solve_ms": 0.879092,
+        "median_total_ms": 0.940071,
+        "iterations": [
+          4
+        ],
+        "final_error": 41.26518306724348
+      },
+      "default_2": {
+        "median_solve_ms": 0.652783,
+        "median_total_ms": 0.701279,
+        "iterations": [
+          4
+        ],
+        "final_error": 41.26518306724348
+      },
+      "default_3": {
+        "median_solve_ms": 0.717176,
+        "median_total_ms": 0.7648210000000001,
+        "iterations": [
+          4
+        ],
+        "final_error": 41.26518306724348
+      }
+    },
+    "full": {
+      "default_1": {
+        "median_solve_ms": 3.795157,
+        "median_total_ms": 3.8929020000000003,
+        "iterations": [
+          4
+        ],
+        "final_error": 41.26518306724312
+      },
+      "default_2": {
+        "median_solve_ms": 3.308161,
+        "median_total_ms": 3.3895470000000003,
+        "iterations": [
+          4
+        ],
+        "final_error": 41.26518306724312
+      },
+      "default_3": {
+        "median_solve_ms": 3.415785,
+        "median_total_ms": 3.498028,
+        "iterations": [
+          4
+        ],
+        "final_error": 41.26518306724312
+      },
+      "single_thread": {
+        "median_solve_ms": 1.317729,
+        "median_total_ms": 1.353619,
+        "iterations": [
+          4
+        ],
+        "final_error": 41.26518306724312
+      }
+    },
+    "minimal": {
+      "default_1": {
+        "median_solve_ms": 1.427358,
+        "median_total_ms": 1.4616369999999999,
+        "iterations": [
+          4
+        ],
+        "final_error": 41.26518306724312
+      },
+      "default_2": {
+        "median_solve_ms": 1.609824,
+        "median_total_ms": 1.657729,
+        "iterations": [
+          4
+        ],
+        "final_error": 41.26518306724312
+      },
+      "default_3": {
+        "median_solve_ms": 1.398105,
+        "median_total_ms": 1.442631,
+        "iterations": [
+          4
+        ],
+        "final_error": 41.26518306724312
+      }
+    },
+    "native": {
+      "default_1": {
+        "median_solve_ms": 3.033303,
+        "median_total_ms": 3.0703590000000003,
+        "iterations": [
+          4
+        ],
+        "final_error": 60.623570440435806
+      },
+      "default_2": {
+        "median_solve_ms": 2.941203,
+        "median_total_ms": 2.974726,
+        "iterations": [
+          4
+        ],
+        "final_error": 60.623570440435806
+      },
+      "default_3": {
+        "median_solve_ms": 3.574886,
+        "median_total_ms": 3.6214199999999996,
+        "iterations": [
+          4
+        ],
+        "final_error": 60.623570440435806
+      },
+      "single_thread": {
+        "median_solve_ms": 1.28986,
+        "median_total_ms": 1.30566,
+        "iterations": [
+          4
+        ],
+        "final_error": 60.623570440435806
+      }
+    }
+  },
+  "slam_medium_fixed": {
+    "classic": {
+      "default_1": {
+        "median_solve_ms": 33.767333,
+        "median_total_ms": 34.066807,
+        "iterations": [
+          10
+        ],
+        "final_error": 381.3166737037132
+      },
+      "default_2": {
+        "median_solve_ms": 28.224812,
+        "median_total_ms": 28.463395,
+        "iterations": [
+          10
+        ],
+        "final_error": 381.3166737037132
+      },
+      "default_3": {
+        "median_solve_ms": 28.804176,
+        "median_total_ms": 29.086215999999997,
+        "iterations": [
+          10
+        ],
+        "final_error": 381.3166737037132
+      }
+    },
+    "full": {
+      "default_1": {
+        "median_solve_ms": 70.626932,
+        "median_total_ms": 70.953063,
+        "iterations": [
+          5
+        ],
+        "final_error": 381.31667370371343
+      },
+      "default_2": {
+        "median_solve_ms": 65.169039,
+        "median_total_ms": 65.49271399999999,
+        "iterations": [
+          5
+        ],
+        "final_error": 381.31667370371343
+      },
+      "default_3": {
+        "median_solve_ms": 63.734454,
+        "median_total_ms": 64.09436600000001,
+        "iterations": [
+          5
+        ],
+        "final_error": 381.31667370371343
+      },
+      "single_thread": {
+        "median_solve_ms": 41.300397,
+        "median_total_ms": 41.496271,
+        "iterations": [
+          5
+        ],
+        "final_error": 381.31667370371343
+      }
+    },
+    "minimal": {
+      "default_1": {
+        "median_solve_ms": 50.232426,
+        "median_total_ms": 50.407297,
+        "iterations": [
+          5
+        ],
+        "final_error": 381.31667370371343
+      },
+      "default_2": {
+        "median_solve_ms": 53.479082,
+        "median_total_ms": 53.538351999999996,
+        "iterations": [
+          5
+        ],
+        "final_error": 381.31667370371343
+      },
+      "default_3": {
+        "median_solve_ms": 45.338603,
+        "median_total_ms": 45.511013,
+        "iterations": [
+          5
+        ],
+        "final_error": 381.31667370371343
+      }
+    },
+    "native": {
+      "default_1": {
+        "median_solve_ms": 25.549969,
+        "median_total_ms": 25.803722,
+        "iterations": [
+          7
+        ],
+        "final_error": 8833.624815485382
+      },
+      "default_2": {
+        "median_solve_ms": 25.588993,
+        "median_total_ms": 25.837901,
+        "iterations": [
+          7
+        ],
+        "final_error": 8833.624815485382
+      },
+      "default_3": {
+        "median_solve_ms": 30.382327,
+        "median_total_ms": 30.633084,
+        "iterations": [
+          7
+        ],
+        "final_error": 8833.624815485382
+      },
+      "single_thread": {
+        "median_solve_ms": 17.242351,
+        "median_total_ms": 17.315246,
+        "iterations": [
+          7
+        ],
+        "final_error": 8833.624815485382
+      }
+    }
+  },
+  "slam_medium_converged": {
+    "classic": {
+      "default_1": {
+        "median_solve_ms": 7.139182,
+        "median_total_ms": 7.480768,
+        "iterations": [
+          4
+        ],
+        "final_error": 381.31667370375675
+      },
+      "default_2": {
+        "median_solve_ms": 5.528434,
+        "median_total_ms": 5.783124,
+        "iterations": [
+          4
+        ],
+        "final_error": 381.31667370375675
+      },
+      "default_3": {
+        "median_solve_ms": 5.93542,
+        "median_total_ms": 6.209688,
+        "iterations": [
+          4
+        ],
+        "final_error": 381.31667370375675
+      }
+    },
+    "full": {
+      "default_1": {
+        "median_solve_ms": 15.944732,
+        "median_total_ms": 16.180389,
+        "iterations": [
+          4
+        ],
+        "final_error": 381.31667370375624
+      },
+      "default_2": {
+        "median_solve_ms": 14.429518,
+        "median_total_ms": 14.741634,
+        "iterations": [
+          4
+        ],
+        "final_error": 381.31667370375624
+      },
+      "default_3": {
+        "median_solve_ms": 14.410594,
+        "median_total_ms": 14.673124,
+        "iterations": [
+          4
+        ],
+        "final_error": 381.31667370375624
+      },
+      "single_thread": {
+        "median_solve_ms": 8.319723,
+        "median_total_ms": 8.470915,
+        "iterations": [
+          4
+        ],
+        "final_error": 381.31667370375624
+      }
+    },
+    "minimal": {
+      "default_1": {
+        "median_solve_ms": 10.554298,
+        "median_total_ms": 10.775998999999999,
+        "iterations": [
+          4
+        ],
+        "final_error": 381.31667370375624
+      },
+      "default_2": {
+        "median_solve_ms": 8.954327,
+        "median_total_ms": 9.11136,
+        "iterations": [
+          4
+        ],
+        "final_error": 381.31667370375624
+      },
+      "default_3": {
+        "median_solve_ms": 8.971489,
+        "median_total_ms": 9.197426,
+        "iterations": [
+          4
+        ],
+        "final_error": 381.31667370375624
+      }
+    },
+    "native": {
+      "default_1": {
+        "median_solve_ms": 10.814341,
+        "median_total_ms": 11.006745,
+        "iterations": [
+          4
+        ],
+        "final_error": 8833.624836576084
+      },
+      "default_2": {
+        "median_solve_ms": 10.783656,
+        "median_total_ms": 10.973378,
+        "iterations": [
+          4
+        ],
+        "final_error": 8833.624836576084
+      },
+      "default_3": {
+        "median_solve_ms": 14.224278,
+        "median_total_ms": 14.510237,
+        "iterations": [
+          4
+        ],
+        "final_error": 8833.624836576084
+      },
+      "single_thread": {
+        "median_solve_ms": 8.917073,
+        "median_total_ms": 8.995126,
+        "iterations": [
+          4
+        ],
+        "final_error": 8833.624836576084
+      }
+    }
+  },
+  "slam_large_fixed": {
+    "classic": {
+      "default_1": {
+        "median_solve_ms": 177.086113,
+        "median_total_ms": 178.144734,
+        "iterations": [
+          10
+        ],
+        "final_error": 1485.6783908490524
+      },
+      "default_2": {
+        "median_solve_ms": 139.120306,
+        "median_total_ms": 139.947352,
+        "iterations": [
+          10
+        ],
+        "final_error": 1485.6783908490524
+      },
+      "default_3": {
+        "median_solve_ms": 142.630042,
+        "median_total_ms": 143.583157,
+        "iterations": [
+          10
+        ],
+        "final_error": 1485.6783908490524
+      }
+    },
+    "full": {
+      "default_1": {
+        "median_solve_ms": 169.48385,
+        "median_total_ms": 169.85957299999998,
+        "iterations": [
+          6
+        ],
+        "final_error": 1485.6783908490518
+      },
+      "default_2": {
+        "median_solve_ms": 153.758265,
+        "median_total_ms": 154.06533199999998,
+        "iterations": [
+          6
+        ],
+        "final_error": 1485.6783908490518
+      },
+      "default_3": {
+        "median_solve_ms": 153.002974,
+        "median_total_ms": 153.30294999999998,
+        "iterations": [
+          6
+        ],
+        "final_error": 1485.6783908490518
+      },
+      "single_thread": {
+        "median_solve_ms": 168.043412,
+        "median_total_ms": 168.211525,
+        "iterations": [
+          6
+        ],
+        "final_error": 1485.6783908490518
+      }
+    },
+    "minimal": {
+      "default_1": {
+        "median_solve_ms": 222.99713,
+        "median_total_ms": 223.17866899999999,
+        "iterations": [
+          6
+        ],
+        "final_error": 1485.6783908490518
+      },
+      "default_2": {
+        "median_solve_ms": 181.712237,
+        "median_total_ms": 181.854366,
+        "iterations": [
+          6
+        ],
+        "final_error": 1485.6783908490518
+      },
+      "default_3": {
+        "median_solve_ms": 184.653715,
+        "median_total_ms": 184.828497,
+        "iterations": [
+          6
+        ],
+        "final_error": 1485.6783908490518
+      }
+    },
+    "native": {
+      "default_1": {
+        "median_solve_ms": 138.563082,
+        "median_total_ms": 139.08806800000002,
+        "iterations": [
+          10
+        ],
+        "final_error": 2906522.822767444
+      },
+      "default_2": {
+        "median_solve_ms": 147.878438,
+        "median_total_ms": 148.20771399999998,
+        "iterations": [
+          10
+        ],
+        "final_error": 2906522.822767444
+      },
+      "default_3": {
+        "median_solve_ms": 162.823438,
+        "median_total_ms": 163.21726700000002,
+        "iterations": [
+          10
+        ],
+        "final_error": 2906522.822767444
+      },
+      "single_thread": {
+        "median_solve_ms": 167.263003,
+        "median_total_ms": 167.551714,
+        "iterations": [
+          10
+        ],
+        "final_error": 2906522.822767444
+      }
+    }
+  },
+  "slam_large_converged": {
+    "classic": {
+      "default_1": {
+        "median_solve_ms": 35.819607,
+        "median_total_ms": 36.984367,
+        "iterations": [
+          4
+        ],
+        "final_error": 1485.6783908495695
+      },
+      "default_2": {
+        "median_solve_ms": 27.071177,
+        "median_total_ms": 27.972807000000003,
+        "iterations": [
+          4
+        ],
+        "final_error": 1485.6783908495695
+      },
+      "default_3": {
+        "median_solve_ms": 30.734965,
+        "median_total_ms": 31.772981,
+        "iterations": [
+          4
+        ],
+        "final_error": 1485.6783908495695
+      }
+    },
+    "full": {
+      "default_1": {
+        "median_solve_ms": 29.364114,
+        "median_total_ms": 29.686149,
+        "iterations": [
+          3
+        ],
+        "final_error": 1485.6783915734175
+      },
+      "default_2": {
+        "median_solve_ms": 27.91708,
+        "median_total_ms": 28.236659,
+        "iterations": [
+          3
+        ],
+        "final_error": 1485.6783915734175
+      },
+      "default_3": {
+        "median_solve_ms": 31.219428,
+        "median_total_ms": 31.567867,
+        "iterations": [
+          3
+        ],
+        "final_error": 1485.6783915734175
+      },
+      "single_thread": {
+        "median_solve_ms": 27.674332,
+        "median_total_ms": 27.885908999999998,
+        "iterations": [
+          3
+        ],
+        "final_error": 1485.6783915734175
+      }
+    },
+    "minimal": {
+      "default_1": {
+        "median_solve_ms": 31.183101,
+        "median_total_ms": 31.362317,
+        "iterations": [
+          3
+        ],
+        "final_error": 1485.6783915734175
+      },
+      "default_2": {
+        "median_solve_ms": 29.135366,
+        "median_total_ms": 29.344428,
+        "iterations": [
+          3
+        ],
+        "final_error": 1485.6783915734175
+      },
+      "default_3": {
+        "median_solve_ms": 28.82636,
+        "median_total_ms": 28.975337,
+        "iterations": [
+          3
+        ],
+        "final_error": 1485.6783915734175
+      }
+    },
+    "native": {
+      "default_1": {
+        "median_solve_ms": 658.906296,
+        "median_total_ms": 659.409368,
+        "iterations": [
+          53
+        ],
+        "final_error": 2874799.5812455495
+      },
+      "default_2": {
+        "median_solve_ms": 650.549369,
+        "median_total_ms": 650.8978109999999,
+        "iterations": [
+          53
+        ],
+        "final_error": 2874799.5812455495
+      },
+      "default_3": {
+        "median_solve_ms": 644.647391,
+        "median_total_ms": 645.008831,
+        "iterations": [
+          53
+        ],
+        "final_error": 2874799.5812455495
+      },
+      "single_thread": {
+        "median_solve_ms": 736.216538,
+        "median_total_ms": 736.450407,
+        "iterations": [
+          53
+        ],
+        "final_error": 2874799.5812455495
+      }
+    }
+  }
+}

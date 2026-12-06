@@ -1,0 +1,7 @@
+/build*/
+/.cache/
+/compile_commands.json
+/gtsam/
+/gtsam_minimal/tools/build/
+__pycache__/
+*.py[cod]

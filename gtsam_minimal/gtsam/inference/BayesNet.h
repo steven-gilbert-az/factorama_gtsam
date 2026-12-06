@@ -1,0 +1,77 @@
+/* ----------------------------------------------------------------------------
+
+* GTSAM Copyright 2010, Georgia Tech Research Corporation,
+* Atlanta, Georgia 30332-0415
+* All Rights Reserved
+* Authors: Frank Dellaert, et al. (see THANKS for the full author list)
+
+* See LICENSE for the license information
+
+* -------------------------------------------------------------------------- */
+
+/**
+ * @file    BayesNet.h
+ * @brief   Bayes network
+ * @author  Frank Dellaert
+ * @author  Richard Roberts
+ */
+
+#pragma once
+
+#include <gtsam/inference/FactorGraph.h>
+
+#include <memory>
+#include <string>
+
+namespace gtsam {
+
+/**
+ * A BayesNet is a tree of conditionals, stored in elimination order.
+ * @ingroup inference
+ */
+template <class CONDITIONAL>
+class BayesNet : public FactorGraph<CONDITIONAL> {
+ private:
+  typedef FactorGraph<CONDITIONAL> Base;
+
+ public:
+  typedef typename std::shared_ptr<CONDITIONAL>
+      sharedConditional;  ///< A shared pointer to a conditional
+
+ protected:
+  /// @name Protected Constructors
+  /// @{
+
+  /** Default constructor as an empty BayesNet */
+  BayesNet() {}
+
+  /** Construct from iterator over conditionals */
+  template <typename ITERATOR>
+  BayesNet(ITERATOR firstConditional, ITERATOR lastConditional)
+      : Base(firstConditional, lastConditional) {}
+
+  /**
+   * Constructor that takes an initializer list of shared pointers.
+   *  BayesNet<SymbolicConditional> bn = {make_shared<SymbolicConditional>(),
+   * ...};
+   */
+  BayesNet(std::initializer_list<sharedConditional> conditionals)
+      : Base(conditionals) {}
+
+  /// @}
+
+ public:
+  /// @name Testable
+  /// @{
+
+  /** print out graph */
+  void print(
+      const std::string& s = "BayesNet",
+      const KeyFormatter& formatter = DefaultKeyFormatter) const override;
+
+  /// @}
+};
+
+}  // namespace gtsam
+
+#include <gtsam/inference/BayesNet-inst.h>

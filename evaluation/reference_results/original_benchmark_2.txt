@@ -1,0 +1,29 @@
+SLAM-like Levenberg-Marquardt benchmark: exactly 10 iterations, min of 10 runs. Pose 0 is fixed; consecutive poses have position and orientation between factors.
+Factorama columns use 3D unit-bearing residuals. Native GTSAM uses 2D calibrated camera-frame projection residuals, so its factors have lower residual dimensionality.
+
+Problem sizes (pose 0 fixed; Factorama splits each between constraint into position and orientation factors):
+scenario       DoF     between  Factorama f    Factorama r      GTSAM f        GTSAM r
+--------------------------------------------------------------------------------------
+small          132           7          104            312           98            228
+medium         624          29          658           1974          630           1380
+large         2394          99         2598           7794         2500           5400
+Table 1: SOLVE only (bridge includes Factorama-to-GTSAM translation)
+scenario  poses     landmarks   observations     vanilla Factorama     Factorama + GTSAM           GTSAM
+----------------------------------------------------------------------------------------------
+small     8         30          90                         4.090ms              14.180ms         5.910ms
+medium    30        150         600                       33.003ms              61.042ms        23.371ms
+large     100       600         2400                     139.572ms             155.154ms       134.917ms
+
+Table 2: BUILD + SOLVE
+scenario  poses     landmarks   observations     vanilla Factorama     Factorama + GTSAM           GTSAM
+----------------------------------------------------------------------------------------------
+small     8         30          90                         4.143ms              14.222ms         5.971ms
+medium    30        150         600                       33.253ms              62.816ms        22.631ms
+large     100       600         2400                     140.499ms             162.402ms       138.576ms
+
+Table 3: WORK IN THE FASTEST SOLVE RUN (accepted LM updates and final/initial objective ratio)
+scenario  vanilla ok vanilla ratio bridge ok  bridge ratio  GTSAM ok   GTSAM ratio
+----------------------------------------------------------------------------------
+small             10      4.82e-04         6      4.82e-04         5      1.26e-08
+medium            10      8.40e-04         5      8.40e-04         7      2.23e-07
+large             10      1.25e-03         6      1.25e-03        10      7.04e-05
